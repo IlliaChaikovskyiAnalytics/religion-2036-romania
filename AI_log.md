@@ -128,7 +128,7 @@ This was not a single accept/reject. I set the direction at several points, and 
 
 ## 4. One claim I checked
 
-**Claim:** the AI said that the question "Do you believe in God?" (F050) was not asked in WVS wave 5 (2005–2009), so it cannot be used for Romania's 2005 survey and F063, F025, F028 are codes for variables about belonging, believeing and practicing and that's what we need for the analysis. 
+**Claim:** the AI said that the question "Do you believe in God?" (F050) was not asked in WVS wave 5 (2005–2009), so it cannot be used for Romania's 2005 survey and F025, F063 and F028 are the variables for belonging, believing and practice and that's what we need for the analysis. 
 **Source checked against:** the official *Common EVS/WVS Dictionary – Integrated Values Surveys 1981–2022* (`Common_EVS_WVS_Dictionary_IVS.xlsx`, downloaded from the WVS website), sheet "IVS_EVS_and_WVS_Variables", row F050, columns for WVS waves 1–7. I also checked my own R output.
 
 **Result:** I open the file myself and the cell for WVS 5 is empty, while waves 1–4, 6 and 7 list the variable names V183, V166, V183, V191, V148 and Q165. Also, variable F025 contain religious denomination, F028 - "how often do you attend religious services" and F063 - "how important the God for you", which corresponds to belonging, practice and believing respectively. So claim is confirmed. 
