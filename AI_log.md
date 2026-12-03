@@ -108,8 +108,6 @@ Link to the full conversation: https://claude.ai/share/08e7230e-0771-41a4-94db-6
 42. "зайшов"
     *"I'm signed in"* (after I signed in to GitHub myself in the app's browser)
 
-*(add any later prompts here)*
-
 ## 3. What I did with the output
 
 This was not a single accept/reject. I set the direction at several points, and twice the AI's output had to be corrected.
