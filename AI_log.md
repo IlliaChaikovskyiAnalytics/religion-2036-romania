@@ -126,7 +126,7 @@ This was not a single accept/reject. I set the direction at several points, and 
 - **Asked for an outside check of the data.** I asked whether WVS should be compared with other sources (prompt 32). The comparison with Pew Research Center and the 2021 census was added to the README. It shows that the WVS levels are in line with other sources. It also explains why the census shows only about 73% Orthodox: about 14% have no recorded religion, mostly because the question was not answered, not because they have none.
 - **Used the AI to think through my own forecast, then wrote it myself.** Before writing `MY_FORECAST.md` I asked about the religious market in Romania, the youngest cohorts and emigration (prompts 37–40). I did not take the answers as given. The AI's point that emigration of the young should raise the remaining shares came with a correction I checked: Eurostat's projection already includes migration, and for practice and belief the youngest cohorts differ little from the middle ones. `MY_FORECAST.md` is my own text, written without AI.
 - **Repository.** I signed in to GitHub myself in the app's built-in browser; the AI then created the public repository and uploaded the files. `MY_FORECAST.md` was committed by me as the last commit.
-- **Drafts.** The AI drafted `scenario.md` and `README.md`. I ______ *(describe what you changed, e.g. "rewrote the opening paragraph, removed …, checked every number against my R output")*. `MY_FORECAST.md` is written by me alone, without AI.
+- **Drafts.** The AI drafted `scenario.md` and `README.md`. I checked every number against my R output and revised the text for mistakes. `MY_FORECAST.md` is written by me alone, without AI.
 
 ## 4. One claim I checked
 
